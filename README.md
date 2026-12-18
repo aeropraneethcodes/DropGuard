@@ -1,6 +1,6 @@
 # DropGuard
 
-[Project website](https://dropguard-aerospace.nativepitch10.chatgpt.site/) · [Compression lab](https://dropguard-aerospace.nativepitch10.chatgpt.site/lab/) · [Sample inspection record](https://dropguard-aerospace.nativepitch10.chatgpt.site/insight/sample/?asset=DG-P01-DEMO01)
+[Project website](https://aeropraneethcodes.github.io/DropGuard/) · [Compression lab](https://aeropraneethcodes.github.io/DropGuard/lab/) · [Sample inspection record](https://aeropraneethcodes.github.io/DropGuard/insight/sample/?asset=DG-P01-DEMO01)
 
 DropGuard explores two questions about a shared drone. Can replaceable cushions soften a landing? Can the next pilot tell how far the cushion moved after it springs back?
 
@@ -21,7 +21,9 @@ npm test
 npm run dev -- --port 4180
 ```
 
-Open [the local preview](http://localhost:4180/DropGuard/). The preview serves the most recent build. To publish a change, edit the source, build and test, then commit the source and the generated docs directory together.
+Open [the local preview](http://localhost:4180/DropGuard/). The preview serves the most recent build. Edit the source, rebuild and run the tests. Commit the source and the generated `docs/` directory together on `main`.
+
+GitHub Pages publishes from the root of `gh-pages`. To release a new version, copy the contents of `docs/` (including `.nojekyll`) to the root of that branch, commit and push. Check the [Pages deployment](https://github.com/aeropraneethcodes/DropGuard/actions) before sharing the public link. A commit on `main` alone will not publish changes.
 
 | Location | Contents |
 | --- | --- |
@@ -30,7 +32,7 @@ Open [the local preview](http://localhost:4180/DropGuard/). The preview serves t
 | src/ModelDialog.tsx and src/mesh.ts | Interactive STL viewer |
 | public/lab | Standalone simulation, energy calculator and CSV analyzer |
 | public | Fonts, licenses, team photographs, brand and model assets |
-| docs | Built GitHub Pages site, served from the main branch |
+| docs | Static build on `main`, copied to the root of `gh-pages` for publication |
 
 The site runs without an API or server-side database. The sample log stays in the browser on that origin. It is separate from the standalone Insight prototype. Use only fictional data in the demo.
 
