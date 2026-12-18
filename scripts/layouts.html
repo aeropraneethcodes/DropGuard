@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>DropGuard responsive review</title>
+    <style>
+      body {
+        background: #c6c9c7;
+        font: 15px system-ui;
+        margin: 0;
+        color: #171b1d;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 15px;
+        background: #fff;
+        flex-wrap: wrap;
+      }
+      button,
+      select {
+        font: inherit;
+        padding: 6px;
+      }
+      main {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-evenly;
+        gap: 10px;
+        padding: 8px;
+        flex-wrap: wrap;
+      }
+      iframe {
+        border: 0;
+        display: block;
+        background: #fff;
+      }
+      output {
+        display: block;
+        min-height: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <label
+        >Route
+        <select id="route">
+          <option value="/DropGuard/">Home</option>
+          <option value="/DropGuard/technology/">Technology</option>
+          <option value="/DropGuard/research/">Research</option>
+          <option value="/DropGuard/insight/">Insight</option>
+          <option value="/DropGuard/about/">About</option>
+          <option value="/DropGuard/research/prospectus/">Prospectus</option>
+          <option value="/DropGuard/insight/sample/">Label demo</option>
+          <option value="/DropGuard/404/">404</option>
+        </select></label
+      >
+      <button id="check">Check layout</button><button id="triple">Phones</button
+      ><button id="tablet">Phone and tablet</button><button id="desktop">Desktop</button
+      ><button id="full">Full height</button>
+    </header>
+    <main></main>
+    <script>
+      const row = document.querySelector('main'),
+        route = document.querySelector('select')
+      function layout(widths) {
+        row.replaceChildren()
+        for (const w of widths) {
+          const card = document.createElement('div'),
+            label = document.createElement('output'),
+            frame = document.createElement('iframe')
+          frame.width = w
+          frame.height = 830
+          frame.title = w + 'px preview'
+          card.append(label, frame)
+          row.append(card)
+          frame.onload = () => frame.contentDocument.fonts.ready.then(report)
+          frame.src = route.value
+        }
+      }
+      function report() {
+        document.querySelectorAll('iframe').forEach((f) => {
+          const doc = f.contentDocument.documentElement
+          f.previousSibling.textContent =
+            f.width +
+            'px · ' +
+            doc.scrollHeight +
+            'h · overflow ' +
+            (doc.scrollWidth - doc.clientWidth) +
+            'px'
+        })
+      }
+      route.onchange = () =>
+        document.querySelectorAll('iframe').forEach((f) => {
+          f.height = 830
+          f.src = route.value
+        })
+      document.querySelector('#check').onclick = report
+      document.querySelector('#triple').onclick = () => layout([320, 390, 460])
+      document.querySelector('#tablet').onclick = () => layout([390, 768])
+      document.querySelector('#desktop').onclick = () => layout([1280])
+      document.querySelector('#full').onclick = () =>
+        document
+          .querySelectorAll('iframe')
+          .forEach((f) => (f.height = f.contentDocument.documentElement.scrollHeight))
+      layout([390, 768])
+    </script>
+  </body>
+</html>

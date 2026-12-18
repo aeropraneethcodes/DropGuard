@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aeropraneethcodes.github.io/DropGuard/sitemap.xml

@@ -1,0 +1,691 @@
+@media (max-width: 1150px) {
+  .wrap {
+    width: 89%;
+  }
+  .hero-copy p {
+    width: 90%;
+  }
+  .hero-copy .actions {
+    gap: 0.7rem;
+  }
+  .btn {
+    padding-inline: 1.1rem;
+  }
+  .hero-copy .btn {
+    font-size: 0.925rem;
+  }
+  .problem .copy {
+    padding-block: 4.5rem;
+  }
+  .two {
+    gap: 6%;
+  }
+  .steps {
+    gap: 1rem;
+  }
+  .fig-marker {
+    gap: 0.4rem;
+  }
+  .workflow-buttons button {
+    padding-block: 1.05rem;
+  }
+  .photo-pair {
+    gap: 0.6rem;
+  }
+  .photo-pair figcaption {
+    font-size: 0.8rem;
+  }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+  .wrap {
+    width: 90%;
+  }
+  :root {
+    --space: 4.2rem;
+  }
+  .hero {
+    grid-template-columns: 54% 46%;
+    min-height: 32rem;
+  }
+  .hero-copy h1 {
+    font-size: 4.76vw;
+  }
+  .hero-copy .kicker {
+    letter-spacing: 0.01em;
+    gap: 0.48rem;
+    font-size: 0.745rem;
+  }
+  .hero-copy .kicker::before {
+    width: 1.25rem;
+  }
+  .hero-copy p {
+    font-size: 1rem;
+    width: 94%;
+  }
+  .hero .btn {
+    min-height: 2.9rem;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.875rem;
+  }
+  .hero-copy .actions {
+    gap: 0.5rem;
+    margin-top: 1.55rem;
+  }
+  .hardware figcaption {
+    margin: 1rem 0 0;
+  }
+  .action {
+    font-size: 0.8125rem;
+    gap: 0.3rem;
+  }
+  .fig-marker {
+    font-size: 0.75rem;
+    gap: 0.33rem;
+  }
+  .fig-marker svg {
+    display: none;
+  }
+  .lead {
+    font-size: 0.8rem;
+  }
+  .problem-in {
+    grid-template-columns: 49% 47%;
+  }
+  .problem .copy {
+    padding-block: 4rem;
+  }
+  .blueprint figcaption {
+    font-size: 0.765rem;
+    gap: 0.4rem;
+  }
+  .blueprint img {
+    width: 121%;
+  }
+  .page-intro {
+    gap: 5%;
+  }
+  .page-intro h1,
+  .about-lead h1 {
+    font-size: 2.65rem;
+  }
+  .intro-copy p {
+    font-size: 1rem;
+  }
+  .foot-top nav {
+    gap: 1.25rem;
+  }
+  .foot-top nav a {
+    font-size: 0.875rem;
+  }
+  .foot-top p {
+    max-width: 17.5rem;
+  }
+  .spec-id {
+    top: 0.55rem;
+    left: 0.8rem;
+    font-size: 0.875rem;
+  }
+  .view-icon {
+    bottom: 0.5rem;
+    right: 0.5rem;
+    font-size: 0.75rem;
+  }
+  .specimen h3 {
+    font-size: 1.11rem;
+  }
+  .workflow {
+    grid-template-columns: 37% 59%;
+    gap: 4%;
+  }
+  .workflow-buttons button {
+    font-size: 1.05rem;
+  }
+  .aircraft-study {
+    grid-template-columns: 1fr 1fr;
+  }
+  .photo-pair img {
+    aspect-ratio: 0.7;
+  }
+  .steps {
+    gap: 0.8rem;
+  }
+  .steps button {
+    font-size: 0.875rem;
+  }
+  .math {
+    font-size: 1.52rem;
+  }
+  .equation {
+    gap: 4%;
+  }
+  .insight-block {
+    grid-template-columns: 0.96fr 1.04fr;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --space: 3.75rem;
+  }
+  .wrap {
+    width: 89%;
+    max-width: 36rem;
+  }
+  .site-top .wrap,
+  .site-foot .wrap {
+    max-width: none;
+  }
+  .nav-wrap {
+    height: 4.2rem;
+  }
+  .brand {
+    width: 9.25rem;
+    margin-left: -0.31rem;
+  }
+  .menu {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-right: -0.65rem;
+  }
+  #nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 1px);
+    flex-direction: column;
+    align-items: stretch;
+    background: var(--paper);
+    gap: 0;
+    padding: 0.5rem 5.5% 1.5rem;
+    box-shadow: 0 28px 30px #14191916;
+  }
+  #nav.open {
+    display: flex;
+  }
+  #nav a {
+    font-size: 1.08rem;
+    padding: 1rem 0.15rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  #nav a::after {
+    width: 1.5rem;
+    height: 2px;
+    bottom: -1px;
+  }
+  h1,
+  .page-intro h1,
+  .about-lead h1 {
+    font-size: clamp(2.2rem, 8.8vw, 3.25rem);
+    line-height: 1.07;
+  }
+  h2 {
+    font-size: clamp(1.9rem, 7.25vw, 2.65rem);
+    line-height: 1.12;
+    letter-spacing: -0.046em;
+    text-wrap: pretty;
+  }
+  h2 + p {
+    margin-top: 1.1rem;
+  }
+  p {
+    line-height: 1.56;
+  }
+  .kicker {
+    font-size: 0.75rem;
+    gap: 0.58rem;
+    letter-spacing: 0.045em;
+    margin-bottom: 1.15rem;
+  }
+  .kicker::before {
+    width: 1.5rem;
+  }
+  .two,
+  .page-intro,
+  .hero,
+  .problem-in,
+  .workflow,
+  .equation,
+  .reading-list > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+    min-height: 0;
+  }
+  .copy {
+    max-width: none;
+  }
+  .hero {
+    padding: 3rem 0 2.2rem;
+    gap: 2.9rem;
+  }
+  .hero-copy {
+    padding: 0;
+  }
+  .hero-copy .kicker {
+    font-size: clamp(0.75rem, 2vw, 0.825rem);
+    letter-spacing: 0;
+    text-transform: none;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero-copy .kicker::before {
+    width: 1.3rem;
+  }
+  .hero-copy h1 {
+    font-size: clamp(1.8rem, 8.96vw, 3.63rem);
+    letter-spacing: -0.053em;
+    line-height: 1.07;
+  }
+  .hero-copy p {
+    width: 100%;
+    max-width: none;
+    font-size: 1rem;
+    line-height: 1.53;
+    margin-top: 1.18rem;
+  }
+  .actions,
+  .hero-copy .actions {
+    margin-top: 1.55rem;
+    gap: 0.6rem;
+  }
+  .btn,
+  .hero .btn {
+    font-size: 0.89rem;
+    min-height: 2.92rem;
+    padding: 0.72rem 0.9rem;
+  }
+  .hero-copy .btn {
+    font-size: clamp(0.85rem, 3.5vw, 0.96rem);
+    padding-inline: clamp(0.68rem, 3vw, 1.4rem);
+  }
+  .drawing {
+    aspect-ratio: 1.32;
+  }
+  .drawing::before {
+    background-size: 30px 30px;
+    inset: -4% -4%;
+  }
+  .render-box {
+    width: 108%;
+    left: -2.5%;
+  }
+  .drawing i {
+    transform: scale(0.8);
+  }
+  .hardware figcaption {
+    margin: 0.72rem 0.12rem 0;
+  }
+  .fig-marker {
+    font-size: 0.75rem;
+  }
+  .action {
+    font-size: 0.82rem;
+    min-height: 44px;
+    gap: 0.4rem;
+  }
+  .lead {
+    font-size: 0.8rem;
+  }
+  .problem-in {
+    padding: var(--space) 0 2.5rem;
+    gap: 1.7rem;
+  }
+  .problem .copy {
+    padding: 0;
+    max-width: none;
+  }
+  .problem p {
+    max-width: none;
+  }
+  .blueprint {
+    width: 100%;
+    min-height: 0;
+  }
+  .blueprint img {
+    position: relative;
+    width: 100%;
+    left: 0;
+    top: 0;
+    max-width: 29rem;
+    margin: auto;
+    transform: rotate(-11deg);
+  }
+  .blueprint figcaption {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    justify-content: center;
+    font-size: 0.75rem;
+    gap: 0.5rem;
+  }
+  .tech-block .copy,
+  .story-block .copy,
+  .team-story .copy {
+    grid-row: 1;
+    max-width: none;
+  }
+  .tech-block {
+    gap: 3rem;
+  }
+  .section-head {
+    display: block;
+  }
+  .section-head .text-link {
+    margin-top: 0.9rem;
+  }
+  .specimens {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.2rem;
+    margin-top: 2rem;
+  }
+  .inspect {
+    aspect-ratio: 1.65;
+  }
+  .inspect img {
+    width: 86%;
+  }
+  .specimen h3 {
+    margin: 0.95rem 0 0.4rem;
+  }
+  .specimen p {
+    margin-top: 0.55rem;
+  }
+  .page-intro {
+    gap: 1.3rem;
+    padding: 3.25rem 0 2.4rem;
+  }
+  .intro-copy p {
+    font-size: 1rem;
+  }
+  .system {
+    gap: 1.75rem;
+    padding-block: 3rem;
+  }
+  .aircraft-study {
+    margin-top: 1.85rem;
+  }
+  .photo-pair img {
+    aspect-ratio: 0.78;
+  }
+  .spec-list {
+    margin-top: 2.4rem;
+  }
+  table,
+  tbody,
+  caption {
+    display: block;
+  }
+  tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #bdc2bf;
+  }
+  th,
+  td,
+  th:first-child,
+  th:nth-child(2) {
+    font-size: 0.972rem;
+    width: 100%;
+    border: 0;
+    padding: 0;
+  }
+  td:nth-child(2) {
+    font-size: 0.94rem;
+  }
+  td:nth-child(3) {
+    grid-column: 1/-1;
+    font-size: 0.9rem;
+  }
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .steps {
+    gap: 0.5rem;
+    justify-content: space-between;
+  }
+  .steps button {
+    font-size: 0.875rem;
+  }
+  .explanation {
+    min-height: 8em;
+  }
+  .witness-diagram figcaption {
+    font-size: 0.83rem;
+  }
+  .hypothesis,
+  .control-layout,
+  .progress,
+  .app-info,
+  .file-access {
+    gap: 1.7rem;
+  }
+  .equation,
+  .reading-list > div {
+    gap: 1.3rem;
+  }
+  .reading-list > div {
+    gap: 0.6rem;
+  }
+  .math {
+    font-size: clamp(1.6rem, 6vw, 2rem);
+  }
+  .prospectus {
+    padding-top: 2.4rem;
+  }
+  .paper-tools .btn {
+    font-size: 0.84rem;
+    padding-inline: 0.6rem;
+  }
+  .prospectus h1 {
+    font-size: 2.08rem;
+  }
+  .workflow {
+    gap: 1.35rem;
+  }
+  .workflow-buttons button {
+    padding: 1rem 0.1rem;
+  }
+  .workflow-shot figcaption {
+    font-size: 0.8rem;
+    flex-wrap: wrap;
+  }
+  .sample-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: 3rem;
+    gap: 1.2rem;
+  }
+  .screen-dialog img {
+    max-width: none;
+    width: 55rem;
+    max-height: none;
+  }
+  .screen-dialog .zoom-scroll {
+    max-height: 57vh;
+  }
+  .modal-inner {
+    padding: 1rem;
+  }
+  .modal-title h2 {
+    font-size: 1.2rem;
+  }
+  .viewer-stage canvas {
+    max-height: 48vh;
+  }
+  .viewer-foot,
+  .model-options {
+    gap: 0.8rem;
+  }
+  .demo-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.3rem;
+    margin: 2rem 0;
+  }
+  .lookup {
+    flex-wrap: wrap;
+  }
+  .about-lead {
+    padding-top: 3.1rem;
+  }
+  .about-lead figure img {
+    aspect-ratio: 1.03;
+  }
+  .founders dl > div {
+    padding-block: 1.2rem;
+  }
+  .site-foot {
+    padding: 3rem 0 2rem;
+  }
+  .foot-top,
+  .foot-end {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .foot-top {
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+  }
+  .foot-top nav {
+    gap: 0.3rem 1.35rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .foot-top nav a {
+    font-size: 0.92rem;
+  }
+  .foot-end {
+    gap: 1.25rem;
+    line-height: 1.45;
+  }
+}
+@media (max-width: 390px) {
+  .hero-copy .kicker {
+    letter-spacing: -0.025em;
+    gap: 0.48rem;
+  }
+  .hero-copy .kicker::before {
+    width: 1.05rem;
+  }
+  .hero-copy .btn {
+    padding-inline: 0.62rem;
+    font-size: 0.84rem;
+  }
+  .fig-marker {
+    gap: 0.29rem;
+  }
+  .fig-marker svg {
+    display: none;
+  }
+  .action {
+    gap: 0.28rem;
+  }
+  .spec-id {
+    left: 0.75rem;
+    top: 0.7rem;
+  }
+  .steps button {
+    font-size: 0.81rem;
+  }
+}
+@media (max-width: 355px) {
+  .hero-copy .kicker::before,
+  .fig-marker .sep {
+    display: none;
+  }
+  .hero-copy .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .hero-copy .btn {
+    font-size: 0.94rem;
+  }
+  .fig-marker {
+    flex-wrap: wrap;
+    max-width: 7rem;
+  }
+  .paper-tools {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+@media print {
+  .site-top,
+  .site-foot,
+  .paper-tools,
+  .skip,
+  .action,
+  button {
+    display: none !important;
+  }
+  body,
+  .pale,
+  .dark {
+    background: white;
+    color: black;
+    --muted: #444;
+    --text: #222;
+  }
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  figure,
+  .equation,
+  .reading-list > div {
+    break-inside: avoid;
+  }
+  .prospectus {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+  .prospectus h1 {
+    font-size: 25pt;
+  }
+  .prospectus h2 {
+    font-size: 16pt;
+    margin: 1.2rem 0 0.4rem;
+  }
+  .prospectus p,
+  .prospectus .reading-list {
+    font-size: 10.5pt;
+    line-height: 1.48;
+    margin-top: 0.65rem;
+  }
+  .reading-list > div {
+    display: block;
+    padding: 0.65rem 0;
+  }
+  .reading-list .micro {
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .reading-list a::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+    overflow-wrap: anywhere;
+  }
+}
