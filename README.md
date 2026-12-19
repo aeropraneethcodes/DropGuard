@@ -39,3 +39,8 @@ The site runs without an API or server-side database. The sample log stays in th
 ## Credits
 
 The research page lists engineering sources and AI assistance. The fonts and bundled libraries carry their respective license notices. The mockups illustrate a proposed mounting system. All print geometries shown here are bench specimens.
+
+
+## Research lab development acknowledgment
+
+Model and code developed with OpenAI ChatGPT.
