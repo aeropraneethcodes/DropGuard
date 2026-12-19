@@ -11,7 +11,7 @@ async function adapt(dir) {
       const original = await readFile(path, 'utf8')
       const updated = original
         .replaceAll('https://aeropraneethcodes.github.io/DropGuard', origin)
-        .replace(/(["'`])\/DropGuard(?=\/|["'`])/g, '$1')
+        .replace(/\/DropGuard(?=\/|["'`])/g, '')
       if (updated !== original) await writeFile(path, updated)
     }
   }
