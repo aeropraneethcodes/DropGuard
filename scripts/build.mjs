@@ -61,7 +61,7 @@ for (const [key, meta] of Object.entries(pages)) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${description}">
-<meta name="robots" content="noindex">
+<meta name="robots" content="${noIndex ? 'noindex' : 'index, follow'}">
 <meta name="theme-color" content="#F5F4EF">
 ${noIndex ? '' : '<link rel="canonical" href="' + url + '">'}
 <meta property="og:type" content="website">
@@ -106,7 +106,7 @@ for (const [old, page] of Object.entries({
   await writeFile(join(out, old + '.html'), html)
 }
 await writeFile(out + '/.nojekyll', '')
-urls.push('<url><loc>' + site + '/lab/</loc></url>')
+// The experimental lab remains noindex and is excluded from the sitemap.
 await writeFile(
   out + '/sitemap.xml',
   '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
